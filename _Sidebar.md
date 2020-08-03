@@ -9,8 +9,8 @@
 
 # FPGA Tool Performance
 
- * [GitHub](https://github.com/SymbiFlow/fpga-tool-perf)
- * [Wiki](https://github.com/SymbiFlow/fpga-tool-perf/wiki)
+ * [GitHub Repository](https://github.com/SymbiFlow/fpga-tool-perf)
+ * [Wiki Home Page](https://github.com/SymbiFlow/fpga-tool-perf/wiki)
 
 ---
 
