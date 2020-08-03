@@ -1,0 +1,64 @@
+# `exhaust.py`
+
+`exhaust.py` runs through the entire lineup of toolchains and projects, saving the stats and reporting the success or failure of each run. You can also specify a single toolchain and/or project, to run only the builds that match the toolchain and/or project. 
+
+It makes the list of run by iterating through the `src` directory, and it prints the success or failure of each by iterating through the `build` directory.
+
+Below is an example run of `exhuast.py`, specifying the `vivado-yosys` toolchain.
+```
+python3 exhaust.py --toolchain vivado-yosys --out-prefix build/_vivado-yosys
+100%|████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 13/13 [28:07<00:00, 129.79s/test]
++-------------------------+--------------+---------+--------------+--------+------------+----------+-------------+--------+
+| Project                 | Toolchain    | Family  | Part         | Board  | Build Type | Build N. | Options     |        |
++-------------------------+--------------+---------+--------------+--------+------------+----------+-------------+--------+
+| blinky                  | yosys-vivado | xc7     | a35tcsg324-1 | arty   | generic    | 000      | xdc_carry-n | passed |
+| ibex                    | yosys-vivado | xc7     | a35tcsg324-1 | arty   | generic    | 000      | xdc_carry-n | passed |
+| litex-linux             | yosys-vivado | xc7     | a35tcsg324-1 | arty   | generic    | 000      | xdc_carry-n | passed |
+| murax                   | yosys-vivado | xc7     | a35tcpg236-1 | basys3 | generic    | 000      | xdc_carry-n | passed |
+| oneblink                | yosys-vivado | xc7     | a35tcpg236-1 | basys3 | generic    | 000      | xdc_carry-n | passed |
+| oneblink                | yosys-vivado | xc7     | a35tcsg324-1 | arty   | generic    | 000      | xdc_carry-n | passed |
+| oneblink                | yosys-vivado | xc7     | z010clg400-1 | zybo   | generic    | 000      | xdc_carry-n | passed |
+| picorv32-wrap           | yosys-vivado | xc7     | a35tcsg324-1 | arty   | generic    | 000      | xdc_carry-n | passed |
+| picorv32-wrap           | yosys-vivado | xc7     | z010clg400-1 | zybo   | generic    | 000      | xdc_carry-n | passed |
+| picosoc-simpleuart-wrap | yosys-vivado | xc7     | a35tcpg236-1 | basys3 | generic    | 000      | xdc_carry-n | passed |
+| picosoc-spimemio-wrap   | yosys-vivado | xc7     | a35tcpg236-1 | basys3 | generic    | 000      | xdc_carry-n | passed |
+| picosoc-wrap            | yosys-vivado | xc7     | a35tcpg236-1 | basys3 | generic    | 000      | xdc_carry-n | passed |
+| vexriscv-verilog        | yosys-vivado | xc7     | a35tcpg236-1 | basys3 | generic    | 000      | xdc_carry-n | passed |
++-------------------------+--------------+---------+--------------+--------+------------+----------+-------------+--------+
+| Passed:                 | 13           | Failed: | 0            |        |            |          |             | 100%   |
++-------------------------+--------------+---------+--------------+--------+------------+----------+-------------+--------+
+```
+So, running `exhaust.py` is pretty straightforward, but there are a few arguments that are explained below.
+***
+
+### Basic Arguments
+These arguments are not required, but can be used to specify qualifiers about the type of builds you want to be run.
+
+`--project` - Only this project will be run.
+
+`--toolchain` - Only this toolchain will be run.
+***
+
+### Extra Arguments
+These arguments enhance/modify the normal run.
+
+`--verbose` - Turns on a logger that prints messages during the run to help with debugging.
+
+`--parameters` - 
+
+`--fail` - 
+***
+
+### Directory Argument
+
+`--out-prefix` - This argument changes the folder to which you save the build details. The default is the `build/_exhaust-runs` directory. But if you put `--out-prefix build/vivado_runs`, then it will save the project files to the `build/vivado_runs` directory. This looks like a great way to split up runs into organized categories and to avoid including builds from previous exhaust.py runs in the summary.
+***
+
+### Build Arguments
+
+The two commands below allow you to specify a name to differentiate from a previous run.
+
+`--build_type` - gives the project a name.
+
+`--build` - gives the project a number (really just another name). 
+***
