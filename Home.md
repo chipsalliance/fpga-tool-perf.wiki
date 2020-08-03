@@ -14,6 +14,6 @@ fpga-tool-perf is a project that generates bitstreams using various commercial a
 - **Details regarding the functionality of fpgaperf.py and its arguments**
 - *(Last Updated July 2020)*
 
-### [exhaust.py](https://github.com/SymbiFlow/fpga-tool-perf/wiki/fpgaperf)
+### [exhaust.py](https://github.com/SymbiFlow/fpga-tool-perf/wiki/exhaust)
 - **Details regarding the functionality of exhaust.py and its arguments**
 - *(Last Updated July 2020)*
