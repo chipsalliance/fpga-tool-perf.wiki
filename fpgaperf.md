@@ -165,4 +165,4 @@ oneblink_vivado_xc7_a35tcpg236-1_basys3_justforfun_2_xdc_carry-n
 ```
 ***
 
-To add a new project to the project directory, follow the instructions on the [NewProjectInsertion wiki page](https://github.com/SymbiFlow/fpga-tool-perf/wiki/NewProjectInstruction).
+To add a new project to the project directory, follow the instructions on the [NewProjectInsertion wiki page](https://github.com/SymbiFlow/fpga-tool-perf/wiki/NewProjectInsertion).
