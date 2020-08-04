@@ -32,7 +32,7 @@ So, running `exhaust.py` is pretty straightforward, but there are a few argument
 ***
 
 ### Basic Arguments
-These arguments are not required, but can be used to specify qualifiers about the type of builds you want to be run.
+These arguments are not required but can be used to specify qualifiers about the type of builds you want to be run.
 
 `--project` - Only this project will be run.
 
@@ -46,7 +46,7 @@ These arguments enhance/modify the normal run.
 
 `--parameters` - 
 
-`--fail` - 
+`--fail` - If there are failing tests, prints an error message.
 ***
 
 ### Directory Argument
@@ -58,7 +58,7 @@ These arguments enhance/modify the normal run.
 
 The two commands below allow you to specify a name to differentiate from a previous run.
 
-`--build_type` - gives the project a name.
+`--build_type` - Gives each build a name.
 
-`--build` - gives the project a number (really just another name). 
+`--build` - Gives each build a number (really just another name). 
 ***
