@@ -58,7 +58,7 @@ These arguments enhance/modify the normal run.
 
 The two commands below allow you to specify a name to differentiate from a previous run.
 
-`--build_type` - Gives each build a name.
+`--build_type` - Gives each build a name (default: "generic").
 
-`--build` - Gives each build a number (really just another name). 
+`--build` - Gives each build a number (default: "000").
 ***
