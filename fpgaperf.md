@@ -136,7 +136,7 @@ python3 fpgaperf.py --list-seedable
 
 ### Directory Arguments
 
-`--out-prefix` - This argument changes the folder to which you save the build details. The default is the `build` directory. But if you put `--out-prefix other`, then it will save the project files to the `other` directory. This is a great way to split up project runs into organized categories. (Default: 'build')
+`--out-prefix` - This argument changes the folder to which you save the build details. The default is the `build` directory. But if you put `--out-prefix other`, then it will save the project files to the `other` directory. This is a great way to split up project runs into organized categories.
 
 `--out-dir` - Instead of changing just the folder to place the directory in, this argument becomes the entire path from the fpga-tool-perf directory.
 
