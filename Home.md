@@ -17,3 +17,6 @@ fpga-tool-perf is a project that generates bitstreams using various commercial a
 ### [exhaust.py](https://github.com/SymbiFlow/fpga-tool-perf/wiki/exhaust)
 - **Details regarding the functionality of exhaust.py and its arguments**
 - *(Last Updated August 2020)*
+
+----------------------------------
+Initially created by Ryan Johnson, August 2020.
