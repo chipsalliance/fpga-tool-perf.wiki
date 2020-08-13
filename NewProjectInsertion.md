@@ -17,10 +17,10 @@ mkdir constr
 touch constr/basys3.pcf
 touch constr/basys3.xdc
 ```
-If you don't have both the `.pcf` and `.xdc` files, You can look at the other projects for examples of how the `.xdc` and `.pcf` code correspond.
+If you don't have both the `.pcf` and `.xdc` files, You can look at the other projects for examples of how the `.xdc` code and `.pcf` code correspond.
 
 #### *Step 2.*
-Within the `project` directory, create a `.json` file under the name of the project. Copy the contents of another project's `.json` file and modify it to match your project's specs. It will look like somthing like this:
+Within the `project` directory, create a `.json` file under the name of the project. Copy the contents of another project's `.json` file and modify it to match your project's specs. It will look like something like this:
 ```json
 {
     "srcs": [
@@ -44,7 +44,8 @@ Within the `project` directory, create a `.json` file under the name of the proj
         "vivado-yosys": {
             "basys3": ["basys3.xdc"]
         }
-    }
+    },
+    "vendors": ["xilinx"]
 }
 ```
 
@@ -55,3 +56,6 @@ python3 fpgaperf.py --project counter --toolchain vpr --board basys3
 python3 fpgaperf.py --project counter --toolchain vivado --board basys3
 ```
 There may be errors if your `.xdc` or `.pcf` files have the wrong syntax. Debug, modify, and run until it works, and you have successfully added a new project to fpga-tool-perf.
+
+----------------------------------
+Initially created by Ryan Johnson, August 2020.
