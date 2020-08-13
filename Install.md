@@ -42,3 +42,6 @@ Activate the environment that has been created. This can be done by running `con
 source env.sh
 ```
 You are all set! Now check out the [fpgaperf.py wiki page](https://github.com/SymbiFlow/fpga-tool-perf/wiki/fpgaperf) for help getting started with toolchain testing.
+
+----------------------------------
+Initially created by Ryan Johnson, August 2020.
