@@ -49,7 +49,7 @@ These arguments enhance/modify the normal run.
 
 `--overwrite` - Passes the overwrite argument to each of the fpagperf runs.
 
-`--parameters` - Set parameters for the specified toolchain. (# Update with better description #)
+`--parameters` - Sets parameters for the specified toolchain.
 
 `--fail` - If there are failing tests, prints an error message.
 ***
