@@ -2,11 +2,11 @@
 
 `exhaust.py` runs through the entire lineup of supported toolchains, projects, and boards, saving the stats and reporting the success or failure of each run. You can also specify a list of toolchains, projects, and/or boards to run only the builds that match the arguments.
 
-It makes the list of runs by iterating through the `src` directory, and it prints the success or failure of each by iterating through the `build` directory.
+It makes the list of runs by iterating through the `src` directory. It uses `fpgaperf.py`'s 'run' function to build it and then prints the success or failure of each by iterating through the `build` directory.
 
-Below is an example run of `exhuast.py`, specifying the `vivado-yosys` toolchain.
+Below is an example run of `exhuast.py`, specifying the `yosys-vivado` toolchain.
 ```
-$ python3 exhaust.py --toolchain vivado-yosys --out-prefix build/_vivado-yosys
+$ python3 exhaust.py --toolchain yosys-vivado --out-prefix build/_yosys-vivado
 Writing to build/_vivado-yosys
 100%|██████████████████████████████████████████████████████████████████████████████████████████████████████| 13/13 [28:07<00:00, 129.79s/test]
 +-------------------------+--------------+---------+--------------+--------+------------+----------+-------------+--------+
@@ -47,7 +47,9 @@ These arguments enhance/modify the normal run.
 
 `--verbose` - Turns on a logger that prints messages during the run to help with debugging.
 
-`--parameters` - 
+`--overwrite` - Passes the overwrite argument to each of the fpagperf runs.
+
+`--parameters` - Set parameters for the specified toolchain. (# Update with better description #)
 
 `--fail` - If there are failing tests, prints an error message.
 ***
