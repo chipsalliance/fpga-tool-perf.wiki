@@ -97,15 +97,15 @@ These arguments enhance/modify the normal run.
 
 `--overwrite` - Deletes the build folder before the run, so that it can be built again from scratch.
 
-`--params_file` - 
+`--params_file` - Sets parameters for the specified toolchain.
 
-`--params_string` -
+`--params_string` - Sets parameters for the specified toolchain.
 
-`--strategy` -
+`--strategy` - Sets a strategy, which is passed to the toolchain.
 
-`--carry` - 
+`--carry` - Sets the preference to carry, if the toolchain has the option.
 
-`--no-carry` - 
+`--no-carry` - Sets the preference to no-carry, if the toolchain has the option.
 
 `--seed` - Specifies a seed for the random factors of the run for vpr. If you want a better picture of a project's runtime and stats, you could try running the same project multiple times with different seeds and take the averages. However, `--seed` does not work with every toolchain. (see `--list-seedable`)
 ***
