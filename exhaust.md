@@ -51,6 +51,8 @@ These arguments enhance/modify the normal run.
 
 `--parameters` - Sets parameters for the specified toolchain.
 
+`--run_config` - Runs configuration file in JSON format.
+
 `--fail` - If there are failing tests, prints an error message.
 ***
 
