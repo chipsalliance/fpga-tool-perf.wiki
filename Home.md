@@ -4,7 +4,7 @@ fpga-tool-perf is a project that generates bitstreams using various commercial a
 
 ### [fpga-tool-perf Install Process](https://github.com/SymbiFlow/fpga-tool-perf/wiki/Install) 
 - **Install instructions for fpga-tool-perf**
-- *(Last Updated August 2020)*
+- *(Last Updated November 2020)*
 
 ### [New Project Insertion Instructions](https://github.com/SymbiFlow/fpga-tool-perf/wiki/NewProjectInsertion)
 - **Simple instructions for inserting a new verilog project to be used**
