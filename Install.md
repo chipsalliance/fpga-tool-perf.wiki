@@ -4,7 +4,11 @@ fpga-tool-perf, like the rest of the Symbiflow tools, works on Linux machines on
 ```
 git clone https://github.com/symbiflow/fpga-tool-perf
 cd fpga-tool-perf
-make env
+make install_symbiflow
+make install_quicklogic
+TOOLCHAIN=symbiflow make env
+TOOLCHAIN=quicklogic make env
+TOOLCHAIN=nextpnr make env
 ```
 Close and re-open the terminal.
 ```
@@ -21,12 +25,16 @@ export VIVADO_SETTINGS=/home/student/Xilinx_2017.2/Vivado/2017.2/settings64.sh
 ```
 cd ~
 git clone https://github.com/symbiflow/fpga-tool-perf
+cd fpga-tool-perf/
 ```
 #### *Step 2.* 
-From there, enter the directory and run `make env`. This will install Miniconda within the `fpga-tool-perf/env` directory and create an environment called `fpga-tool-perf-env`, populating it with all the needed packages (from default channels and from symbiflow). This will take some time. For Example:
+This step will install Miniconda within the `fpga-tool-perf/env` directory and create an environment called `fpga-tool-perf-env`, populating it with all the needed packages (from default channels and from symbiflow). This will take some time. First, we install the needed tools, and then make the environment with the following commands:
 ```
-cd fpga-tool-perf/
-make env
+make install_symbiflow
+make install_quicklogic
+TOOLCHAIN=symbiflow make env
+TOOLCHAIN=quicklogic make env
+TOOLCHAIN=nextpnr make env
 ```
 #### *Step 3.* 
 Close and re-open the terminal.
